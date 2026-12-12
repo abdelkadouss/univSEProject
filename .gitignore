@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+build/
+
+# Database
+*.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+out/
+
+# OS
+.DS_Store.db
+.DS_Store
