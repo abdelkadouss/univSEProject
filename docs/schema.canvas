@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"37c9c1fc843c2b1e","x":-380,"y":-140,"width":420,"height":220,"type":"text","text":"# Acounts\n- id `int` _autoencriment_\n- address `string` _not null_\n- person `int` _foreign key_\n- permistion_string `string` _default=\"000000\"_\n- state `int` default 0"},
+		{"id":"f5fda32df50c283c","x":120,"y":-36,"width":245,"height":133,"type":"text","text":"# Person\n- id `int` _autoincremint_\n- name `string` _not null_"},
+		{"id":"094d9c1fc39a3254","x":93,"y":-300,"width":545,"height":193,"color":"2","type":"text","text":"# NOTES\n- permission string is a 6 cells string each char is present a flag that presents a permission state, 1 for having the permission and 0 for not have it inspired from the unix file permission string\n- state is a number between 0 and 3, 0=idle, 1=active, 2=closed"}
+	],
+	"edges":[
+		{"id":"ee9fb3fb10f366ce","fromNode":"37c9c1fc843c2b1e","fromSide":"right","toNode":"f5fda32df50c283c","toSide":"left"}
+	]
+}
